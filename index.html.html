@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>SEE Sports Fest 2026</title>
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Barlow:wght@400;500;600&family=Barlow+Condensed:wght@600;700&display=swap" rel="stylesheet" />
+<style>
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+:root{
+  --navy:#060e1f;
+  --blue:#1457c8;
+  --blue2:#2d74e8;
+  --gold:#f5a623;
+  --gold2:#ffc84a;
+  --white:#ffffff;
+  --gray:#8a9bbf;
+  --surface:#101d36;
+  --border:rgba(255,255,255,0.08);
+  --green:#25d366;
+}
+html{scroll-behavior:smooth}
+body{background:var(--navy);color:var(--white);font-family:'Barlow',sans-serif;min-height:100vh;overflow-x:hidden}
+
+/* NAV */
+nav{position:fixed;top:0;left:0;right:0;z-index:100;background:rgba(6,14,31,0.95);backdrop-filter:blur(12px);border-bottom:1px solid var(--border);padding:0 2rem;display:flex;align-items:center;justify-content:space-between;height:60px}
+.nav-logo{font-family:'Bebas Neue',sans-serif;font-size:22px;letter-spacing:2px}
+.nav-logo span{color:var(--gold)}
+.nav-links{display:flex;gap:20px;align-items:center}
+.nav-links a{font-family:'Barlow Condensed',sans-serif;font-size:14px;font-weight:600;letter-spacing:1px;text-transform:uppercase;color:var(--gray);text-decoration:none;transition:color 0.2s}
+.nav-links a:hover{color:var(--white)}
+.nav-cta{background:var(--blue)!important;color:#fff!important;padding:7px 18px;border-radius:7px}
+
+/* HERO */
+.hero{position:relative;min-height:100vh;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:5rem 1.5rem 3rem;overflow:hidden}
+.hero-bg{position:absolute;inset:0;z-index:0;background:radial-gradient(ellipse 80% 60% at 50% 0%,rgba(20,87,200,0.35) 0%,transparent 70%),radial-gradient(ellipse 50% 40% at 80% 80%,rgba(245,166,35,0.12) 0%,transparent 60%)}
+.grid-lines{position:absolute;inset:0;z-index:0;background-image:linear-gradient(rgba(255,255,255,0.03) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,0.03) 1px,transparent 1px);background-size:48px 48px}
+.bg-year{position:absolute;bottom:-20px;left:50%;transform:translateX(-50%);font-family:'Bebas Neue',sans-serif;font-size:clamp(120px,25vw,280px);color:rgba(255,255,255,0.03);white-space:nowrap;pointer-events:none;z-index:0;letter-spacing:8px}
+.hero-content{position:relative;z-index:1;max-width:800px}
+.badge{display:inline-flex;align-items:center;gap:8px;background:rgba(245,166,35,0.15);border:1px solid rgba(245,166,35,0.4);border-radius:24px;padding:6px 18px;font-size:11px;font-weight:600;letter-spacing:2.5px;text-transform:uppercase;color:var(--gold2);margin-bottom:1.5rem;animation:fadeUp 0.5s ease both}
+.dot{width:6px;height:6px;background:var(--gold);border-radius:50%;animation:pulse 1.6s infinite}
+@keyframes pulse{0%,100%{opacity:1;transform:scale(1)}50%{opacity:0.4;transform:scale(1.5)}}
+h1{font-family:'Bebas Neue',sans-serif;font-size:clamp(56px,12vw,120px);line-height:0.9;letter-spacing:3px;animation:fadeUp 0.6s 0.1s ease both}
+h1 span{color:var(--gold)}
+.year-tag{font-family:'Barlow Condensed',sans-serif;font-size:clamp(18px,4vw,34px);font-weight:600;letter-spacing:8px;color:var(--blue2);margin:10px 0 18px;animation:fadeUp 0.6s 0.2s ease both}
+.hero-sub{font-size:15px;color:var(--gray);line-height:1.7;max-width:480px;margin:0 auto 2.5rem;animation:fadeUp 0.6s 0.3s ease both}
+.chips{display:flex;flex-wrap:wrap;justify-content:center;gap:10px;margin-bottom:2.5rem;animation:fadeUp 0.6s 0.4s ease both}
+.chip{display:flex;align-items:center;gap:8px;background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:10px 20px;font-family:'Barlow Condensed',sans-serif;font-size:15px;font-weight:600;letter-spacing:1px;text-transform:uppercase;transition:border-color 0.2s,transform 0.2s}
+.chip:hover{border-color:var(--blue2);transform:translateY(-2px)}
+.hero-btns{display:flex;flex-wrap:wrap;gap:12px;justify-content:center;animation:fadeUp 0.6s 0.5s ease both}
+.btn{display:inline-flex;align-items:center;gap:8px;font-family:'Barlow Condensed',sans-serif;font-size:16px;font-weight:700;letter-spacing:1.5px;text-transform:uppercase;padding:13px 30px;border-radius:8px;text-decoration:none;border:none;cursor:pointer;transition:all 0.2s}
+.btn-blue{background:var(--blue);color:#fff}
+.btn-blue:hover{background:var(--blue2);transform:translateY(-2px)}
+.btn-wa{background:var(--green);color:#fff}
+.btn-wa:hover{background:#1da851;transform:translateY(-2px)}
+.btn-out{background:transparent;color:var(--white);border:1px solid var(--border)}
+.btn-out:hover{border-color:var(--white);transform:translateY(-2px)}
+@keyframes fadeUp{from{opacity:0;transform:translateY(20px)}to{opacity:1;transform:translateY(0)}}
+
+/* DIVIDER */
+.divider{height:2px;background:linear-gradient(90deg,transparent,var(--blue),var(--gold),var(--blue),transparent)}
+
+/* SECTIONS */
+.section{max-width:920px;margin:0 auto;padding:4rem 1.5rem}
+.slabel{font-family:'Barlow Condensed',sans-serif;font-size:11px;font-weight:600;letter-spacing:3px;text-transform:uppercase;color:var(--gold);margin-bottom:6px}
+.stitle{font-family:'Bebas Neue',sans-serif;font-size:clamp(30px,5vw,50px);letter-spacing:2px;margin-bottom:10px}
+.sdesc{font-size:15px;color:var(--gray);line-height:1.7;max-width:560px;margin-bottom:2rem}
+
+/* STEPS */
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:14px;margin-top:1rem}
+.step{background:var(--surface);border:1px solid var(--border);border-radius:14px;padding:1.5rem 1.25rem;position:relative;overflow:hidden}
+.step::before{content:'';position:absolute;top:0;left:0;right:0;height:2px;background:linear-gradient(90deg,var(--blue),var(--gold))}
+.step-n{font-family:'Bebas Neue',sans-serif;font-size:44px;color:rgba(255,255,255,0.05);line-height:1;margin-bottom:6px}
+.step-t{font-family:'Barlow Condensed',sans-serif;font-size:16px;font-weight:700;color:var(--white);margin-bottom:5px}
+.step-d{font-size:13px;color:var(--gray);line-height:1.6}
+
+/* FORM */
+.form-wrap{background:var(--surface);border:1px solid var(--border);border-radius:16px;overflow:hidden}
+.form-head{background:linear-gradient(135deg,#1457c8 0%,#0a3d8a 100%);padding:1.5rem 2rem;display:flex;align-items:center;gap:16px}
+.form-head-icon{width:50px;height:50px;background:rgba(255,255,255,0.15);border-radius:12px;display:flex;align-items:center;justify-content:center;font-size:26px;flex-shrink:0}
+.form-head h3{font-family:'Bebas Neue',sans-serif;font-size:22px;letter-spacing:1px}
+.form-head p{font-size:13px;color:rgba(255,255,255,0.6);margin-top:2px}
+.form-wrap iframe{width:100%;height:920px;border:none;display:block;background:#fff}
+
+/* CONTACT */
+.contact-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.c-card{background:var(--surface);border:1px solid var(--border);border-radius:14px;padding:1.5rem;text-align:center;transition:border-color 0.2s,transform 0.2s}
+.c-card:hover{border-color:var(--blue2);transform:translateY(-3px)}
+.c-icon{font-size:34px;margin-bottom:12px}
+.c-title{font-family:'Barlow Condensed',sans-serif;font-size:17px;font-weight:700;margin-bottom:5px;letter-spacing:0.5px}
+.c-val{font-size:13px;color:var(--gray);margin-bottom:14px;line-height:1.6}
+.c-btn{display:inline-block;padding:9px 22px;border-radius:8px;font-family:'Barlow Condensed',sans-serif;font-size:13px;font-weight:700;letter-spacing:1px;text-transform:uppercase;text-decoration:none;border:none;cursor:pointer;transition:all 0.2s}
+.bwa{background:var(--green);color:#fff}.bwa:hover{background:#1da851}
+.bcall{background:#3b82f6;color:#fff}.bcall:hover{background:#2563eb}
+.bemail{background:var(--blue);color:#fff}.bemail:hover{background:var(--blue2)}
+
+/* FOOTER */
+footer{background:#040a17;border-top:1px solid var(--border);text-align:center;padding:2.5rem 1.5rem}
+.flogo{font-family:'Bebas Neue',sans-serif;font-size:28px;letter-spacing:3px;margin-bottom:10px}
+.flogo span{color:var(--gold)}
+.flinks{display:flex;flex-wrap:wrap;justify-content:center;gap:20px;margin:10px 0 14px}
+.flinks a{font-size:13px;color:var(--gray);text-decoration:none;transition:color 0.2s}
+.flinks a:hover{color:var(--white)}
+.fcopy{font-size:12px;color:rgba(255,255,255,0.18);margin-top:8px}
+
+@media(max-width:640px){
+  .nav-links{display:none}
+  .contact-grid{grid-template-columns:1fr}
+  .form-wrap iframe{height:1050px}
+}
+</style>
+</head>
+<body>
+
+<!-- NAV -->
+<nav>
+  <div class="nav-logo">SEE <span>Sports</span> Fest</div>
+  <div class="nav-links">
+    <a href="#about">About</a>
+    <a href="#register">Register</a>
+    <a href="#contact">Contact</a>
+    <a href="#register" class="nav-cta">Register Now</a>
+  </div>
+</nav>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-bg"></div>
+  <div class="grid-lines"></div>
+  <div class="bg-year">2026</div>
+  <div class="hero-content">
+    <div class="badge"><span class="dot"></span> Registration Open Now</div>
+    <h1>SEE <span>Sports</span> Fest</h1>
+    <div class="year-tag">2 0 2 6</div>
+    <p class="hero-sub">The biggest student sports festival of the year. Compete, connect, and show what you're made of.</p>
+    <div class="chips">
+      <div class="chip">⚽ Futsal</div>
+      <div class="chip">🎮 Free Fire</div>
+      <div class="chip">♟ Chess</div>
+    </div>
+    <div class="hero-btns">
+      <a href="#register" class="btn btn-blue">Register Now</a>
+      <a href="https://wa.me/9863576360?text=Hi%2C%20I%20want%20to%20register%20for%20SEE%20Sports%20Fest%202026" target="_blank" class="btn btn-wa">💬 WhatsApp Us</a>
+      <a href="tel:9851400052" class="btn btn-out">📞 Call Us</a>
+    </div>
+  </div>
+</section>
+
+<div class="divider"></div>
+
+<!-- ABOUT -->
+<section class="section" id="about">
+  <div class="slabel">About the event</div>
+  <div class="stitle">What is SEE Sports Fest?</div>
+  <p class="sdesc">Three exciting competitions, one incredible festival. Whether you dribble, shoot, or strategize — there's a place for you at SEE Sports Fest 2026.</p>
+  <div class="steps">
+    <div class="step">
+      <div class="step-n">01</div>
+      <div class="step-t">⚽ Futsal</div>
+      <div class="step-d">Team event (5v5). Register your team, pick your category, and compete on the court.</div>
+    </div>
+    <div class="step">
+      <div class="step-n">02</div>
+      <div class="step-t">🎮 Free Fire</div>
+      <div class="step-d">Squad event (4 players). Form your squad, grind for the crown, claim the victory.</div>
+    </div>
+    <div class="step">
+      <div class="step-n">03</div>
+      <div class="step-t">♟ Chess</div>
+      <div class="step-d">Individual event. Test your strategy and outsmart your opponents at the board.</div>
+    </div>
+  </div>
+</section>
+
+<div class="divider"></div>
+
+<!-- REGISTRATION -->
+<section class="section" id="register">
+  <div class="slabel">Join the fest</div>
+  <div class="stitle">Register Here</div>
+  <p class="sdesc">Fill in the form below. All responses are saved automatically to our Google Sheet. You'll receive confirmation via WhatsApp or email within 24 hours.</p>
+
+  <div class="form-wrap">
+    <div class="form-head">
+      <div class="form-head-icon">🏆</div>
+      <div>
+        <h3>SEE Sports Fest 2026 — Official Registration</h3>
+        <p>Futsal &nbsp;·&nbsp; Free Fire &nbsp;·&nbsp; Chess &nbsp;·&nbsp; Responses saved to Google Sheets</p>
+      </div>
+    </div>
+    <iframe
+      src="https://docs.google.com/forms/d/e/1FAIpQLScMX1RkOiArlFF8jnMVgGMsTJaMzx8XsuhEA-iUacAJJQFJ0w/viewform?embedded=true"
+      title="SEE Sports Fest 2026 Registration Form">
+      Loading form…
+    </iframe>
+  </div>
+</section>
+
+<div class="divider"></div>
+
+<!-- CONTACT -->
+<section class="section" id="contact">
+  <div class="slabel">Get in touch</div>
+  <div class="stitle">Contact Us</div>
+  <p class="sdesc">Have a question about registration or events? Reach us through any channel below.</p>
+
+  <div class="contact-grid">
+    <div class="c-card">
+      <div class="c-icon">💬</div>
+      <div class="c-title">WhatsApp</div>
+      <div class="c-val">+977 9863576360<br><span style="font-size:11px;opacity:0.4">Tap to open chat</span></div>
+      <a class="c-btn bwa" href="https://wa.me/9863576360?text=Hi%2C%20I%20want%20to%20know%20more%20about%20SEE%20Sports%20Fest%202026" target="_blank">Message Us</a>
+    </div>
+    <div class="c-card">
+      <div class="c-icon">📞</div>
+      <div class="c-title">Direct Call</div>
+      <div class="c-val">+977 9851400052<br><span style="font-size:11px;opacity:0.4">Available daily</span></div>
+      <a class="c-btn bcall" href="tel:9851400052">Call Now</a>
+    </div>
+    <div class="c-card">
+      <div class="c-icon">✉️</div>
+      <div class="c-title">Email</div>
+      <div class="c-val">tiruwatapesh@gmail.com<br><span style="font-size:11px;opacity:0.4">Reply within 24 hrs</span></div>
+      <a class="c-btn bemail" href="mailto:tiruwatapesh@gmail.com?subject=SEE%20Sports%20Fest%202026%20Enquiry&body=Hello%2C%0A%0AI%20am%20interested%20in%20SEE%20Sports%20Fest%202026.%0A%0AName%3A%20%0APhone%3A%20%0AEvent%3A%20%0A%0AThank%20you.">Send Email</a>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="flogo">SEE <span>Sports</span> Fest <span style="color:var(--gray);font-size:18px">2026</span></div>
+  <div class="flinks">
+    <a href="#about">About</a>
+    <a href="#register">Register</a>
+    <a href="https://wa.me/9863576360" target="_blank">WhatsApp</a>
+    <a href="tel:9851400052">Call</a>
+    <a href="mailto:tiruwatapesh@gmail.com">Email</a>
+  </div>
+  <div style="font-size:13px;color:var(--gray)">Futsal &nbsp;·&nbsp; Free Fire &nbsp;·&nbsp; Chess</div>
+  <div class="fcopy">© 2026 SEE Sports Fest. All rights reserved.</div>
+</footer>
+
+</body>
+</html>
